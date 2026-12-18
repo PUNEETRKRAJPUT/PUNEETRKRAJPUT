@@ -1,6 +1,6 @@
 # Puneet Kumar
 
-I’m a backend engineer at **Spyne** in Gurugram, India. I build event-driven Node.js and TypeScript services and AI workflows for automotive software. Outside work, I make tools that let you practice debugging real systems.
+I’m a backend engineer at **Spyne** in Gurugram, India. I build event-driven Node.js and TypeScript services and AI workflows for automotive software. Outside work, I build open-source tools for investigating distributed systems and practicing incident response.
 
 **[Portfolio](https://puneetrkrajput.github.io/)** · **[All projects](https://puneetrkrajput.github.io/projects/)** · **[Learning library](https://puneetrkrajput.github.io/library.html)** · [LinkedIn](https://www.linkedin.com/in/puneet-kumar-173111236/) · [Email](mailto:puneetrkrajput@gmail.com)
 
@@ -8,10 +8,12 @@ I’m a backend engineer at **Spyne** in Gurugram, India. I build event-driven N
 
 | Project | What you can do | Start here |
 | --- | --- | --- |
-| [Afterspan](https://github.com/PUNEETRKRAJPUT/afterspan) | Replay a checkout outage, choose the next move and run the same detectors on your local JSON logs or OpenTelemetry traces. | [Play the drill](https://puneetrkrajput.github.io/afterspan/?drill=cold-start#studio) |
+| [Afterspan](https://github.com/PUNEETRKRAJPUT/afterspan) | Trace missing orders, duplicate writes and AI approvals across local exports. | [Open the workbench](https://puneetrkrajput.github.io/afterspan/) |
 | [Redis Quest](https://github.com/PUNEETRKRAJPUT/Redis-Quest) | Fix a fantasy cricket app through 101 levels with real Redis and PostgreSQL. A local release candidate for Apple Silicon. | [Read the guide](https://puneetrkrajput.github.io/Redis-Quest/) |
 | [Inside the Engine](https://github.com/PUNEETRKRAJPUT/inside-the-engine) | Predict what JavaScript runs next across 38 levels in English and Hinglish. | [Play in browser](https://puneetrkrajput.github.io/inside-the-engine/) |
 | [Dock and Roll](https://github.com/PUNEETRKRAJPUT/dock-and-roll) | A Docker learning game set at a ticketing startup. Still in development. | [Read the plan](https://puneetrkrajput.github.io/projects/dock-and-roll/) |
+
+In Afterspan, [review an AI refund](https://puneetrkrajput.github.io/afterspan/?demo=refunds), [compare security coverage](https://puneetrkrajput.github.io/afterspan/security/) or [practice a checkout incident](https://puneetrkrajput.github.io/afterspan/?drill=cold-start#studio).
 
 [Backend Zero to Hero](https://puneetrkrajput.github.io/backend-zero-to-hero/) collects 130 interview questions, diagrams and explanations in English and Hinglish.
 
